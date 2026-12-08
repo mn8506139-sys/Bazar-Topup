@@ -6,7 +6,20 @@
     "banner-1796721958111-6256.jpg",
     "banner-1796721967418-5642.jpg"
   ],
-  "quick": null,
+  "quick": [
+    {
+      "label": "Telegram",
+      "url": "https://@nff4925"
+    },
+    {
+      "label": "Join Group",
+      "url": ""
+    },
+    {
+      "label": "YouTube",
+      "url": ""
+    }
+  ],
   "images": {
     "lu": "img-lu-1796721856021.jpg",
     "in": "img-in-1796721626283.jpg",
